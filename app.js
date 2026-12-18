@@ -1,7 +1,7 @@
 'use strict';
 
 /* ============================================================
-   🔮 예진노트 · 2027 신년운세 놀이터 — app.js
+   🔮 위시로그 · 2027 신년운세 놀이터 — app.js
    외부 라이브러리 없이 동작 (KakaoTalk 인앱 브라우저 호환)
    ============================================================ */
 
@@ -158,9 +158,9 @@ const MINI_PROMO = {
 function miniPromo(kind) {
   const m = MINI_PROMO[kind] || MINI_PROMO.fortune;
   return '<div class="mini-promo">' +
-    '<p class="mini-promo-title">🎀 예진노트 추천</p>' +
+    '<p class="mini-promo-title">🎀 위시로그 추천</p>' +
     '<a class="mini-link" href="https://yejin-note.tistory.com" target="_blank" rel="noopener">' +
-      '<span>📒</span><div><b>예진의 기록노트 (티스토리)</b><em>' + m.tistory + '</em></div></a>' +
+      '<span>📒</span><div><b>위시로그 (티스토리)</b><em>' + m.tistory + '</em></div></a>' +
     '<a class="mini-link" href="' + m.gum.href + '" target="_blank" rel="noopener">' +
       '<span>' + m.gum.ico + '</span><div><b>' + m.gum.name + '</b><em>' + m.gum.sub + '</em></div></a>' +
     '</div>';
