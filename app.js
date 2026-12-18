@@ -54,6 +54,10 @@ function setTab(name, opts) {
     else location.hash = name;
   }
   if (opts.scroll !== false) {
+    const activeBtn = document.querySelector('.tab.is-active');
+    if (activeBtn && activeBtn.scrollIntoView) {
+      try { activeBtn.scrollIntoView({ behavior: 'auto', block: 'nearest', inline: 'center' }); } catch (e) {}
+    }
     const bar = document.getElementById('tabbar');
     const top = bar ? (bar.getBoundingClientRect().top + window.pageYOffset) : 0;
     try { window.scrollTo({ top: Math.max(0, top - 2), behavior: opts.instant ? 'auto' : 'smooth' }); }
